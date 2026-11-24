@@ -1,6 +1,6 @@
 # WeMasterTrade Discount Code, Deals History & Dataset
 
-As of November 2026, the verified WeMasterTrade discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "Halloween Cut: 36% Off Every Package".
+As of November 2026, the verified WeMasterTrade discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "29% Off All Packages, Nov 23-25".
 
 > Best Instant Prop APAC 2026 and Top Instant Funding Innovation Asia 2025 award winner. Read our transparent explanation of the Trustpilot warning at https://wemastertrade.com/understanding-our-trustpilot-page-a-transparent-explanation/ and explore our review page on FXVerify at https://fxverify.com/prop-firms/wemastertrade-review-4594.
 >
@@ -9,23 +9,23 @@ As of November 2026, the verified WeMasterTrade discount code is PFD — 30% OFF
 - Code: PFD
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-10-29
-- Trustpilot: [3.8/5 (2368 reviews)](https://www.trustpilot.com/review/wemastertrade.com)
+- Last deal published: 2026-11-23
+- Trustpilot: [3.8/5 (2370 reviews)](https://www.trustpilot.com/review/wemastertrade.com)
 - GitHub repository: [WeMasterTrade Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/wemastertrade-deals)
 - Activate: [Activate WeMasterTrade Discount Code](https://propfirmdiscount.com/go/wemastertrade)
 - Firm page: [WeMasterTrade Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/wemastertrade/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [WeMasterTrade API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest WeMasterTrade deal: Halloween Cut: 36% Off Every Package
+## Latest WeMasterTrade deal: 29% Off All Packages, Nov 23-25
 
-- Published: 2026-10-29
-- Offer ends: 2026-10-31 (ended)
-- Offer: 36% off
-- Event: Halloween
+- Published: 2026-11-23
+- Offer ends: 2026-11-25
+- Offer: 29% off
+- Event: Black Friday
 - Scope: All Packages
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [WeMasterTrade Deal Page](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-halloween-36-off-all-packages/)
+- Deal page: [WeMasterTrade Deal Page](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-29-off-all-packages/)
 
 ## WeMasterTrade Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current WeMasterTrade deal?**
 
-**Halloween Cut: 36% Off Every Package** — published 2026-10-29. Offer ends: 2026-10-31 (ended). The offer is 36% off.
+**29% Off All Packages, Nov 23-25** — published 2026-11-23. Offer ends: 2026-11-25. The offer is 29% off.
 
 ---
 
 ## WeMasterTrade Deals History
 
-Total deals tracked: **29**
+Total deals tracked: **30**
 
-### 2026 (29 deals)
+### 2026 (30 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-11-23 | WeMasterTrade: 29% Off All Packages, Nov 23-25 | 29% off | 2026-11-25 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-29-off-all-packages/) |
 | 2026-10-29 | WeMasterTrade: Halloween Cut: 36% Off Every Package | 36% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-halloween-36-off-all-packages/) |
 | 2026-10-27 | WeMasterTrade: 33% off every package with a tiered bonus account | 33% off | 2026-11-01 02:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-33-off-all-packages-tiered-bogo/) |
 | 2026-10-23 | WeMasterTrade: 33% Off Packages With Entry Fee Cut | 33% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-33-off-all-packages-limited-codes/) |

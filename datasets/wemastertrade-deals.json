@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13456,
+    "title": "29% Off All Packages, Nov 23-25",
+    "offer_type": "coupon",
+    "discount_value": "29%",
+    "scope": [
+      "All Packages"
+    ],
+    "date_published": "2026-11-23",
+    "date_exp": "2026-11-25",
+    "event": "Black Friday",
+    "last_verified": "2026-11-23",
+    "post_url": "https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-29-off-all-packages/",
+    "prop_firm": "WeMasterTrade",
+    "prop_firm_slug": "wemastertrade",
+    "standing_code": "PFD",
+    "standing_discount": "30%",
+    "activation_link": "https://propfirmdiscount.com/go/wemastertrade",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/wemastertrade/"
+  },
+  {
     "deal_id": 13060,
     "title": "Halloween Cut: 36% Off Every Package",
     "offer_type": "coupon",
