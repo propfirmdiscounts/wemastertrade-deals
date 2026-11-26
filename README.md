@@ -20,7 +20,7 @@ As of November 2026, the verified WeMasterTrade discount code is PFD — 30% OFF
 ## Latest WeMasterTrade deal: 29% Off All Packages, Nov 23-25
 
 - Published: 2026-11-23
-- Offer ends: 2026-11-25
+- Offer ends: 2026-11-25 (ended)
 - Offer: 29% off
 - Event: Black Friday
 - Scope: All Packages
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current WeMasterTrade deal?**
 
-**29% Off All Packages, Nov 23-25** — published 2026-11-23. Offer ends: 2026-11-25. The offer is 29% off.
+**29% Off All Packages, Nov 23-25** — published 2026-11-23. Offer ends: 2026-11-25 (ended). The offer is 29% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **30**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-23 | WeMasterTrade: 29% Off All Packages, Nov 23-25 | 29% off | 2026-11-25 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-29-off-all-packages/) |
+| 2026-11-23 | WeMasterTrade: 29% Off All Packages, Nov 23-25 | 29% off | 2026-11-25 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-29-off-all-packages/) |
 | 2026-10-29 | WeMasterTrade: Halloween Cut: 36% Off Every Package | 36% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-halloween-36-off-all-packages/) |
 | 2026-10-27 | WeMasterTrade: 33% off every package with a tiered bonus account | 33% off | 2026-11-01 02:59 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-33-off-all-packages-tiered-bogo/) |
 | 2026-10-23 | WeMasterTrade: 33% Off Packages With Entry Fee Cut | 33% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-33-off-all-packages-limited-codes/) |
