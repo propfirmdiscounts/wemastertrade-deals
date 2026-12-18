@@ -2,7 +2,7 @@
 
 As of December 2026, the verified WeMasterTrade discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "30% Off Every Account This Black Friday".
 
-> Best Instant Prop APAC 2026 and Top Instant Funding Innovation Asia 2025 award winner. Read our transparent explanation of the Trustpilot warning at https://wemastertrade.com/understanding-our-trustpilot-page-a-transparent-explanation/ and explore our review page on FXVerify at https://fxverify.com/prop-firms/wemastertrade-review-4594.
+> WeMasterTrade keeps its Forex/CFD range focused on two routes, profiled here with company information, contact details, trader reviews and regular fees by account size. The 1-Phase Challenge assesses traders before funding, while Instant Funding skips that stage, and both routes list profit target, drawdown, consistency, profit split and payout conditions for direct comparison. Current deals and discount codes are listed on the separate WeMasterTrade deals page.
 >
 > — WeMasterTrade, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/wemastertrade.com)
 
