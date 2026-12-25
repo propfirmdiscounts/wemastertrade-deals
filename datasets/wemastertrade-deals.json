@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 14238,
+    "title": "Santa's Secret, 33% Off Accounts",
+    "offer_type": "coupon",
+    "discount_value": "33%",
+    "scope": [
+      "All Accounts"
+    ],
+    "date_published": "2026-12-25",
+    "date_exp": "2026-12-25",
+    "event": "Christmas",
+    "last_verified": "2026-12-25",
+    "post_url": "https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/",
+    "prop_firm": "WeMasterTrade",
+    "prop_firm_slug": "wemastertrade",
+    "standing_code": "PFD",
+    "standing_discount": "30%",
+    "activation_link": "https://propfirmdiscount.com/go/wemastertrade",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/wemastertrade/"
+  },
+  {
     "deal_id": 13515,
     "title": "30% Off Every Account This Black Friday",
     "offer_type": "coupon",
