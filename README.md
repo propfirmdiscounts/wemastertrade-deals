@@ -20,7 +20,7 @@ As of December 2026, the verified WeMasterTrade discount code is PFD — 30% OFF
 ## Latest WeMasterTrade deal: Santa's Secret, 33% Off Accounts
 
 - Published: 2026-12-25
-- Offer ends: 2026-12-25
+- Offer ends: 2026-12-25 (ended)
 - Offer: 33% off
 - Event: Christmas
 - Scope: All Accounts
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current WeMasterTrade deal?**
 
-**Santa's Secret, 33% Off Accounts** — published 2026-12-25. Offer ends: 2026-12-25. The offer is 33% off.
+**Santa's Secret, 33% Off Accounts** — published 2026-12-25. Offer ends: 2026-12-25 (ended). The offer is 33% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **32**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-25 | WeMasterTrade: Santa's Secret, 33% Off Accounts | 33% off | 2026-12-25 | Christmas | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/) |
+| 2026-12-25 | WeMasterTrade: Santa's Secret, 33% Off Accounts | 33% off | 2026-12-25 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/) |
 | 2026-11-28 | WeMasterTrade: 30% Off Every Account This Black Friday | 30% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-30-off-all-accounts/) |
 | 2026-11-23 | WeMasterTrade: 29% Off All Packages, Nov 23-25 | 29% off | 2026-11-25 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-29-off-all-packages/) |
 | 2026-10-29 | WeMasterTrade: Halloween Cut: 36% Off Every Package | 36% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-halloween-36-off-all-packages/) |
