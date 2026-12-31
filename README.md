@@ -1,6 +1,6 @@
 # WeMasterTrade Discount Code, Deals History & Dataset
 
-As of December 2026, the verified WeMasterTrade discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "Santa's Secret, 33% Off Accounts".
+As of December 2026, the verified WeMasterTrade discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "34% Off All Accounts to Start New Year 2027".
 
 > Best Instant Prop APAC 2026 and Top Instant Funding Innovation Asia 2025 award winner. Read our transparent explanation of the Trustpilot warning at https://wemastertrade.com/understanding-our-trustpilot-page-a-transparent-explanation/ and explore our review page on FXVerify at https://fxverify.com/prop-firms/wemastertrade-review-4594.
 >
@@ -9,23 +9,23 @@ As of December 2026, the verified WeMasterTrade discount code is PFD — 30% OFF
 - Code: PFD
 - Discount: 30% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-25
-- Trustpilot: [3.7/5 (2365 reviews)](https://www.trustpilot.com/review/wemastertrade.com)
+- Last deal published: 2026-12-31
+- Trustpilot: [3.8/5 (2363 reviews)](https://www.trustpilot.com/review/wemastertrade.com)
 - GitHub repository: [WeMasterTrade Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/wemastertrade-deals)
 - Activate: [Activate WeMasterTrade Discount Code](https://propfirmdiscount.com/go/wemastertrade)
 - Firm page: [WeMasterTrade Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/wemastertrade/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [WeMasterTrade API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest WeMasterTrade deal: Santa's Secret, 33% Off Accounts
+## Latest WeMasterTrade deal: 34% Off All Accounts to Start New Year 2027
 
-- Published: 2026-12-25
-- Offer ends: 2026-12-25 (ended)
-- Offer: 33% off
-- Event: Christmas
-- Scope: All Accounts
+- Published: 2026-12-31
+- Offer ends: 2027-01-01
+- Offer: 34% off
+- Event: New Year's Eve
+- Scope: All Accounts, New Year 2027
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [WeMasterTrade Deal Page](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/)
+- Deal page: [WeMasterTrade Deal Page](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-34-off-all-accounts-new-year/)
 
 ## WeMasterTrade Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current WeMasterTrade deal?**
 
-**Santa's Secret, 33% Off Accounts** — published 2026-12-25. Offer ends: 2026-12-25 (ended). The offer is 33% off.
+**34% Off All Accounts to Start New Year 2027** — published 2026-12-31. Offer ends: 2027-01-01. The offer is 34% off.
 
 ---
 
 ## WeMasterTrade Deals History
 
-Total deals tracked: **32**
+Total deals tracked: **33**
 
-### 2026 (32 deals)
+### 2026 (33 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-31 | WeMasterTrade: 34% Off All Accounts to Start New Year 2027 | 34% off | 2027-01-01 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-34-off-all-accounts-new-year/) |
 | 2026-12-25 | WeMasterTrade: Santa's Secret, 33% Off Accounts | 33% off | 2026-12-25 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/) |
 | 2026-11-28 | WeMasterTrade: 30% Off Every Account This Black Friday | 30% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-30-off-all-accounts/) |
 | 2026-11-23 | WeMasterTrade: 29% Off All Packages, Nov 23-25 | 29% off | 2026-11-25 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-29-off-all-packages/) |
