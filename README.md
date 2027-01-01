@@ -1,6 +1,6 @@
 # WeMasterTrade Discount Code, Deals History & Dataset
 
-As of December 2026, the verified WeMasterTrade discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "34% Off All Accounts to Start New Year 2027".
+As of January 2027, the verified WeMasterTrade discount code is PFD — 30% OFF, which can be applied on the checkout page anytime. The newest is "34% Off All Accounts to Start New Year 2027".
 
 > Best Instant Prop APAC 2026 and Top Instant Funding Innovation Asia 2025 award winner. Read our transparent explanation of the Trustpilot warning at https://wemastertrade.com/understanding-our-trustpilot-page-a-transparent-explanation/ and explore our review page on FXVerify at https://fxverify.com/prop-firms/wemastertrade-review-4594.
 >
