@@ -20,7 +20,7 @@ As of January 2027, the verified WeMasterTrade discount code is PFD — 30% OFF,
 ## Latest WeMasterTrade deal: 34% Off All Accounts to Start New Year 2027
 
 - Published: 2026-12-31
-- Offer ends: 2027-01-01
+- Offer ends: 2027-01-01 (ended)
 - Offer: 34% off
 - Event: New Year's Eve
 - Scope: All Accounts, New Year 2027
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current WeMasterTrade deal?**
 
-**34% Off All Accounts to Start New Year 2027** — published 2026-12-31. Offer ends: 2027-01-01. The offer is 34% off.
+**34% Off All Accounts to Start New Year 2027** — published 2026-12-31. Offer ends: 2027-01-01 (ended). The offer is 34% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **33**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-31 | WeMasterTrade: 34% Off All Accounts to Start New Year 2027 | 34% off | 2027-01-01 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-34-off-all-accounts-new-year/) |
+| 2026-12-31 | WeMasterTrade: 34% Off All Accounts to Start New Year 2027 | 34% off | 2027-01-01 (ended) | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-34-off-all-accounts-new-year/) |
 | 2026-12-25 | WeMasterTrade: Santa's Secret, 33% Off Accounts | 33% off | 2026-12-25 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-christmas-33-off-all-accounts/) |
 | 2026-11-28 | WeMasterTrade: 30% Off Every Account This Black Friday | 30% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-30-off-all-accounts/) |
 | 2026-11-23 | WeMasterTrade: 29% Off All Packages, Nov 23-25 | 29% off | 2026-11-25 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/wemastertrade/wemastertrade-black-friday-29-off-all-packages/) |
